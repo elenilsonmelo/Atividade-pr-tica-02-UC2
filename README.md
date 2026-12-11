@@ -1,1 +1,1 @@
-# Atividade-pr-tica-02-UC2
+# Atividade-pratica-02-UC2
